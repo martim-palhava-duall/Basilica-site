@@ -6,13 +6,15 @@ import Seta from '@/components/home/Seta'
 import { u } from '@/lib/escala'
 import { BILHETEIRA, externo } from '@/lib/links'
 
-/** Fotografia provisória: o desenho usa a mesma nos três espaços. */
+/** Fotografia provisória: o desenho usa a mesma em todos os espaços. */
 const FOTO = '/sobre/culto.jpg'
 
+/** Quatro espaços (o desenho tinha três): 4 × 328 + 3 × 22 = 1378, a largura útil. */
 const ESPACOS = [
-  { chave: 'culto1', largura: 444 },
-  { chave: 'culto2', largura: 444 },
-  { chave: 'culto3', largura: 445 },
+  { chave: 'culto1', largura: 328 },
+  { chave: 'culto2', largura: 328 },
+  { chave: 'culto3', largura: 328 },
+  { chave: 'culto4', largura: 328 },
 ] as const
 
 /**
@@ -44,14 +46,14 @@ export default function SobreCulto() {
           {ESPACOS.map((e, i) => (
             <Revelar key={e.chave} atraso={100 + i * 120} className="max-lg:w-full md:max-lg:w-auto md:max-lg:min-w-0 md:max-lg:flex-1">
               <div className="flex flex-col gap-[calc(20*var(--u))] max-lg:w-full!" style={{ width: u(e.largura) }}>
-                <div className="relative h-[calc(541*var(--u))] max-lg:h-[calc(300*var(--u))] md:max-lg:h-[calc(240*var(--u))] w-full rounded-[calc(4*var(--u))] overflow-hidden">
+                <div className="relative h-[calc(420*var(--u))] max-lg:h-[calc(300*var(--u))] md:max-lg:h-[calc(240*var(--u))] w-full rounded-[calc(4*var(--u))] overflow-hidden">
                   <Image src={FOTO} alt="" fill sizes="445px" className="object-cover" />
                 </div>
                 <div className="flex flex-col gap-[calc(20*var(--u))] w-full">
-                  <h3 className="font-display text-[length:calc(40*var(--u))] leading-[calc(35.2*var(--u))] tracking-[calc(-0.192*var(--u))] font-normal whitespace-nowrap max-lg:whitespace-normal md:max-lg:text-[length:calc(26*var(--u))] md:max-lg:leading-[calc(30*var(--u))] text-[var(--bege-escuro-2)]">
+                  <h3 className="font-display text-[length:calc(40*var(--u))] leading-[calc(35.2*var(--u))] tracking-[calc(-0.192*var(--u))] font-normal md:max-lg:text-[length:calc(22*var(--u))] md:max-lg:leading-[calc(26*var(--u))] text-[var(--bege-escuro-2)]">
                     {t(`${e.chave}Titulo`)}
                   </h3>
-                  <p className="text-[length:var(--t-corpo)] leading-[1.19] opacity-60">{t(`${e.chave}Texto`)}</p>
+                  {t(`${e.chave}Texto`) && <p className="text-[length:var(--t-corpo)] leading-[1.19] opacity-60">{t(`${e.chave}Texto`)}</p>}
                 </div>
               </div>
             </Revelar>

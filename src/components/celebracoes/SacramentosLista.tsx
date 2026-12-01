@@ -257,7 +257,7 @@ export default function SacramentosLista({ items, textos }: { items: Sacramento[
             <div className="flex flex-col gap-[calc(80*var(--u))] max-lg:gap-[calc(32*var(--u))] w-[calc(872*var(--u))] max-w-full">
               <div className="flex flex-col gap-[calc(32*var(--u))] max-lg:gap-[calc(20*var(--u))] w-full">
                 <p className="font-display text-[length:calc(32*var(--u))] max-lg:text-[length:calc(24*var(--u))] leading-[1.2] tracking-[calc(0.96*var(--u))] max-lg:tracking-normal" style={TRIM}>{s.longo}</p>
-                <p className="text-[length:var(--t-corpo)] leading-[1.5]">{s.longo2}</p>
+                {s.longo2.split('\n').map((p) => <p key={p} className="text-[length:var(--t-corpo)] leading-[1.5]">{p}</p>)}
               </div>
 
               <div className="flex gap-[calc(20*var(--u))] items-start max-lg:flex-col max-lg:gap-[calc(32*var(--u))] w-full">
@@ -274,7 +274,7 @@ export default function SacramentosLista({ items, textos }: { items: Sacramento[
                 </div>
                 <div className="flex flex-col gap-[calc(20*var(--u))] w-[calc(426*var(--u))] max-lg:w-full text-[length:var(--t-corpo)] leading-[1.5]">
                   <p className="opacity-40">{textos.preciso}</p>
-                  <p>{s.preciso}</p>
+                  {s.preciso.split('\n').map((p) => <p key={p}>{p}</p>)}
                 </div>
               </div>
             </div>

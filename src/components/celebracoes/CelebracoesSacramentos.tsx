@@ -24,7 +24,12 @@ export default function CelebracoesSacramentos() {
     dias: `${h('cartorioHead')} · ${min(h('cartorioDias'))}, ${min(h('cartorioHoras'))}`,
   }]
   const quando: Record<number, { horas: string; dias: string }[]> = {
-    2: [{ horas: min(h('adoracaoSemHoras')), dias: h('adoracaoSemDias') }],
+    2: [
+      { horas: min(h('missasSemHoras')), dias: h('missasSemDias') },
+      { horas: min(h('missasDomHoras')), dias: h('missasDomDias') },
+    ],
+    // Grupos de preparação para o Crisma
+    3: [1, 2, 3].map((n) => ({ horas: c(`sac3Q${n}Horas`), dias: c(`sac3Q${n}Dias`) })),
     4: [
       { horas: min(h('confissoesMeioHoras')), dias: h('confissoesMeioDias') },
       { horas: min(h('confissoesSemHoras')), dias: h('confissoesSemDias') },

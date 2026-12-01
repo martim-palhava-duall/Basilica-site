@@ -29,8 +29,11 @@ export default function CelebracoesIntro() {
         <div className="flex items-start justify-between max-lg:flex-col max-lg:gap-[calc(24*var(--u))] w-full text-[length:var(--t-corpo)] leading-[1.5] text-[rgba(29,35,40,0.6)]">
           <p className="w-[calc(329*var(--u))] max-lg:w-full">{t('anoLabel')}</p>
           <div className="flex gap-[calc(20*var(--u))] items-start max-lg:flex-col max-lg:w-full">
-            <p className="w-[calc(329*var(--u))] max-lg:w-full">{t('ano1')}</p>
-            <p className="w-[calc(329*var(--u))] max-lg:w-full">{t('ano2')}</p>
+            {(['ano1', 'ano2'] as const).map((k) => (
+              <div key={k} className="flex flex-col gap-[calc(16*var(--u))] w-[calc(329*var(--u))] max-lg:w-full">
+                {t(k).split('\n').map((p) => <p key={p}>{p}</p>)}
+              </div>
+            ))}
           </div>
         </div>
       </Revelar>

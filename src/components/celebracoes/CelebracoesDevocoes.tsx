@@ -5,7 +5,6 @@ import ListaPainel, { type FotoGaleria } from '@/components/ui/ListaPainel'
 const i = (chunks: ReactNode) => (
   <span className="italic font-light" style={{ fontFamily: "var(--font-display)" }}>{chunks}</span>
 )
-const min = (s: string) => s.replace(/ ÀS /g, ' às ')
 
 /** Galeria do painel: as fotografias das galerias do site (lib/galeria) */
 /** Sem galeria até haver fotografias das devoções */
@@ -31,7 +30,6 @@ export default function CelebracoesDevocoes() {
   const h = useTranslations('horarios')
 
   // Os horários da fonte única estão em maiúsculas; no painel lêem-se em texto corrente
-  const adoracaoTarde = min(h('adoracaoSemHoras').split(' · ')[1] ?? '').toLowerCase()
   const missaTarde = (h('missasSemHoras').split(' · ').pop() ?? '').toLowerCase()
 
   return (
@@ -50,7 +48,7 @@ export default function CelebracoesDevocoes() {
           intro: t('sextasCitacao'),
           intro2: t('sextasTexto'),
           quando: [
-            { destaque: adoracaoTarde, texto: t('dev1Adoracao') },
+            { destaque: t('dev1AdorHoras'), texto: t('dev1Adoracao') },
             { destaque: missaTarde, texto: t('dev1Missa') },
           ],
           preciso: t('dev1Preciso'),
