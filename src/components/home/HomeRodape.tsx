@@ -132,7 +132,7 @@ export default function HomeRodape() {
             <Link href="/politica-de-privacidade" className={`whitespace-nowrap ${LINK}`}>{t('rodPrivacidade')}</Link>
             <Link href="/termos-e-condicoes" className={`whitespace-nowrap ${LINK}`}>{t('rodTermos')}</Link>
             <Link href="/politica-de-cookies" className={`whitespace-nowrap ${LINK}`}>{t('rodCookies')}</Link>
-            <a href={DUALL} target="_blank" rel="noopener noreferrer" className={`pl-[calc(24*var(--u))] w-[calc(91*var(--u))] whitespace-nowrap ${LINK}`}>{t('rodDesign')}</a>
+            <a href={DUALL} target="_blank" rel="noopener noreferrer" className={`pl-[calc(24*var(--u))] whitespace-nowrap ${LINK}`}>{t('rodDesign')}</a>
           </div>
         </div>
       </div>
