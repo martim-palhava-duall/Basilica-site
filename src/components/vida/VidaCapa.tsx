@@ -28,7 +28,7 @@ export default function VidaCapa() {
         </div>
         <Revelar atraso={200} className="w-full">
           <div className="relative h-[calc(600*var(--u))] max-lg:h-[calc(320*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-            <Image src="/vida/capa.jpg" alt={t('capaAlt')} fill priority sizes="1376px" className="object-cover" />
+            <Image src="/vida/capa.jpg" alt={t('capaAlt')} fill priority sizes="(max-width: 1023px) 94vw, 96vw" className="object-cover" />
           </div>
         </Revelar>
       </div>

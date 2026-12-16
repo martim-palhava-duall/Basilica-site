@@ -103,10 +103,10 @@ export default function HomeMissao() {
         <div className="flex items-center gap-[calc(16*var(--u))] w-full pt-[calc(48*var(--u))]" style={aparece(800)}>
           <div className="relative size-[calc(72*var(--u))] shrink-0 overflow-hidden rounded-[calc(4*var(--u))]">
             <div className="absolute h-full top-0 overflow-hidden" style={{ left: '-38.95%', width: '177.9%' }}>
-              <Image src="/home/missao-thumb-fundo.jpg" alt="" fill sizes="128px" className="object-cover" />
+              <Image src="/home/missao-thumb-fundo.jpg" alt="" fill sizes="(max-width: 767px) 33vw, (max-width: 1023px) 20vw, 9vw" className="object-cover" />
             </div>
             <div className="absolute w-[calc(152*var(--u))] h-[calc(101*var(--u))]" style={{ left: '50%', top: 'calc(50% + 0.5px)', transform: 'translate(-50%, -50%)' }}>
-              <Image src="/home/missao-thumb.jpg" alt="" fill sizes="152px" className="object-cover" />
+              <Image src="/home/missao-thumb.jpg" alt="" fill sizes="(max-width: 767px) 39vw, (max-width: 1023px) 24vw, 11vw" className="object-cover" />
             </div>
           </div>
           <p className="max-w-[calc(224*var(--u))] pr-[calc(32.25*var(--u))] text-[length:var(--t-etiqueta)] leading-[1.6] opacity-85 whitespace-nowrap">
@@ -120,9 +120,9 @@ export default function HomeMissao() {
       {/* ── Fotografia: 710 × 900, duas camadas como no Figma ── */}
       <div className="relative h-[calc(900*var(--u))] w-[calc(710*var(--u))] max-lg:h-[calc(480*var(--u))] max-lg:w-full shrink-0 overflow-hidden bg-[var(--bege-claro)]">
         <div className="absolute inset-0" style={zoom}>
-          <Image src="/home/missao-foto-fundo.jpg" alt="" fill sizes="(max-width: 1023px) 100vw, 710px" className="object-cover" />
+          <Image src="/home/missao-foto-fundo.jpg" alt="" fill sizes="(max-width: 1023px) 100vw, 56vw" className="object-cover" />
           <div className="absolute left-0 w-full" style={{ top: '-2.83%', height: '118.28%' }}>
-            <Image src="/home/missao-foto.jpg" alt="Cúpula da Basílica da Estrela" fill sizes="(max-width: 1023px) 100vw, 710px" className="object-cover" />
+            <Image src="/home/missao-foto.jpg" alt="Cúpula da Basílica da Estrela" fill sizes="(max-width: 1023px) 100vw, 56vw" className="object-cover" />
           </div>
         </div>
         {/* Cortina bege que sobe e revela a fotografia */}

@@ -3,7 +3,7 @@
 import Image from 'next/image'
 import Link from 'next/link'
 import { usePathname } from 'next/navigation'
-import { useEffect, useRef, type CSSProperties } from 'react'
+import { useEffect, useRef, useSyncExternalStore, type CSSProperties } from 'react'
 import { useTranslations } from 'next-intl'
 import { useMenu } from '@/components/home/MenuContext'
 import Seta from '@/components/home/Seta'
@@ -39,6 +39,12 @@ const COL2: [string, string][] = [
   ['menuContactos', '/contactos'],
 ]
 
+/** Avisa quando a página acaba de carregar (evento 'load') */
+function aoCarregar(avisar: () => void) {
+  window.addEventListener('load', avisar)
+  return () => window.removeEventListener('load', avisar)
+}
+
 export default function HomeMenu() {
   const t = useTranslations('inicio')
   const th = useTranslations('horarios')
@@ -46,6 +52,11 @@ export default function HomeMenu() {
   const fecharRef = useRef<HTMLButtonElement>(null)
   const fecharMobRef = useRef<HTMLButtonElement>(null)
   const pathname = usePathname()
+
+  // A fotografia do menu (fechado, fora do ecrã) só é pedida depois de a página
+  // acabar de carregar: no telemóvel competia com a imagem principal pela rede.
+  const carregada = useSyncExternalStore(aoCarregar, () => document.readyState === 'complete', () => false)
+  const foto = carregada || aberto
 
   // Foco no botão "Fechar" do painel que está à vista (desktop ou mobile)
   useEffect(() => {
@@ -178,7 +189,7 @@ export default function HomeMenu() {
         <div className="absolute top-[calc(120*var(--u))] w-[calc(328*var(--u))] flex flex-col gap-[calc(46*var(--u))]" style={{ left: '75%', ...entra(620) }}>
           <div className="flex flex-col gap-[calc(12*var(--u))]">
             <div className="relative h-[calc(287*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-              <Image src="/home/menu-foto.jpg" alt="" fill sizes="328px" className="object-cover object-[40%_50%]" />
+              {foto && <Image src="/home/menu-foto.jpg" alt="" fill sizes="(max-width: 1023px) 1px, 23vw" className="object-cover object-[40%_50%]" />}
             </div>
             <p className="font-display text-[length:calc(24*var(--u))] leading-[1.2] text-[var(--texto-escuro)]">{t('menuBilhete')}</p>
           </div>
@@ -304,7 +315,7 @@ export default function HomeMenu() {
               className="btn-luz flex flex-col overflow-hidden rounded-[calc(4*var(--u))] bg-[rgba(247,242,238,0.09)] text-[var(--bege-claro-2)]"
             >
               <span className="relative block h-[calc(168*var(--u))] w-full overflow-hidden">
-                <Image src="/home/menu-foto.jpg" alt="" fill sizes="100vw" className="object-cover object-[50%_100%]" />
+                {foto && <Image src="/home/menu-foto.jpg" alt="" fill sizes="(max-width: 1023px) 94vw, 1px" className="object-cover object-[50%_100%]" />}
               </span>
               <span className="flex min-h-[calc(90*var(--u))] items-center px-[calc(18*var(--u))] font-display text-[length:calc(24*var(--u))] leading-[1.2]">{t('menuBilhete')}</span>
               <span className="flex items-center justify-between border-t border-solid border-[rgba(247,242,238,0.22)] px-[calc(18*var(--u))] py-[calc(18*var(--u))]">

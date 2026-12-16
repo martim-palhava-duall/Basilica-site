@@ -30,7 +30,7 @@ export default function ContactosRedes() {
       className="flex h-[calc(561*var(--u))] max-lg:h-auto max-lg:flex-col max-lg:items-stretch max-lg:gap-[calc(40*var(--u))] w-full items-center gap-[calc(20*var(--u))] max-lg:pb-[calc(72*var(--u))] bg-[var(--brand-blue)] text-[var(--bege-claro-2)]"
     >
       <div className="relative h-[calc(561*var(--u))] w-[calc(710*var(--u))] max-lg:h-[calc(300*var(--u))] max-lg:w-full shrink-0">
-        <Image src="/contactos/redes.jpg" alt={t('redesAlt')} fill sizes="710px" className="object-cover" />
+        <Image src="/contactos/redes.jpg" alt={t('redesAlt')} fill sizes="(max-width: 1023px) 100vw, 50vw" className="object-cover" />
       </div>
 
       <div className="flex h-[calc(370*var(--u))] max-lg:h-auto w-[calc(678*var(--u))] max-lg:w-full flex-col px-[calc(32*var(--u))] max-lg:px-[calc(20*var(--u))]">

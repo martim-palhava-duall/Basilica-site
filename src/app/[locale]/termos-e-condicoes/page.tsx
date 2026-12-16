@@ -7,6 +7,7 @@ import { TERMOS } from '@/lib/legal/termos'
 export const metadata: Metadata = {
   title: 'Termos e Condições',
   description: 'As regras de utilização do site da Basílica da Estrela.',
+  alternates: { canonical: '/termos-e-condicoes' },
 }
 
 /** Termos e Condições — conteúdo em lib/legal/termos, desenho em components/legal/PaginaLegal */

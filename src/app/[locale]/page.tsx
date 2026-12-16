@@ -12,6 +12,9 @@ import HomeRodape from '@/components/home/HomeRodape'
 import HomeMenu from '@/components/home/HomeMenu'
 import HomeBarra from '@/components/home/HomeBarra'
 import { MenuProvider } from '@/components/home/MenuContext'
+import type { Metadata } from 'next'
+
+export const metadata: Metadata = { alternates: { canonical: '/' } }
 
 /**
  * Homepage — design novo (Figma "Basilica da Estrela (duall)", nó 115:138).

@@ -8,7 +8,7 @@ import DonativosFazer from '@/components/donativos/DonativosFazer'
 import DonativosSustentar from '@/components/donativos/DonativosSustentar'
 import PaginaInterior from '@/components/home/PaginaInterior'
 
-export const metadata: Metadata = { title: 'Donativos' }
+export const metadata: Metadata = { title: 'Donativos', alternates: { canonical: '/donativos' } }
 
 /**
  * Donativos — design novo (Figma, nó 111:2322). Em construção, secção a secção.

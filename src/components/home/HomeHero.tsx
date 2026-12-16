@@ -92,7 +92,7 @@ export default function HomeHero() {
         <div className="flex flex-col gap-[calc(8*var(--u))] items-center w-full">
           <div className="relative h-[calc(120*var(--u))] w-full rounded-[calc(2*var(--u))] overflow-hidden">
             <div className="absolute left-0 w-full" style={{ top: '-10.89%', height: '113.31%' }}>
-              <Image src="/home/hero-evento.jpg" alt="" fill sizes="204px" className="object-cover" />
+              <Image src="/home/hero-evento.jpg" alt="" fill sizes="(max-width: 1023px) 1px, 15vw" className="object-cover" />
             </div>
           </div>
           <div className="flex items-end justify-between pb-[calc(4*var(--u))] px-[calc(4*var(--u))] w-full">

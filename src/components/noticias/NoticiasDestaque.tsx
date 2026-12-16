@@ -25,7 +25,7 @@ export default function NoticiasDestaque() {
         >
           <div className="relative h-[calc(413*var(--u))] w-[calc(847*var(--u))] max-lg:h-[calc(240*var(--u))] max-lg:w-full shrink-0 overflow-hidden rounded-[calc(4*var(--u))]">
             <div className="absolute inset-0">
-              <Image src="/home/dest-3.jpg" alt="" fill sizes="847px" className="object-cover" />
+              <Image src="/home/dest-3.jpg" alt="" fill sizes="(max-width: 1023px) 91vw, 59vw" className="object-cover" />
             </div>
           </div>
           <div className="flex w-[calc(453*var(--u))] max-lg:w-full max-lg:px-[calc(8*var(--u))] max-lg:pb-[calc(8*var(--u))] flex-col gap-[calc(178*var(--u))] max-lg:gap-[calc(24*var(--u))]">

@@ -113,7 +113,7 @@ export default function HomeRodape() {
         {/* ── Fotografia e "Planear visita" ── */}
         <div className="absolute top-[calc(50*var(--u))] flex flex-col gap-[calc(23*var(--u))] w-[calc(328*var(--u))]" style={{ left: '75%' }}>
           <div className="relative h-[calc(287*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-            <Image src="/home/menu-foto.jpg" alt="" fill sizes="328px" className="object-cover object-[40%_50%]" />
+            <Image src="/home/menu-foto.jpg" alt="" fill sizes="(max-width: 1023px) 1px, 23vw" className="object-cover object-[40%_50%]" />
           </div>
           <Link href={BILHETEIRA} {...externo(BILHETEIRA)} className={`alvo-toque group/btn sem-luz self-start flex items-center gap-[calc(9.6*var(--u))] text-[length:var(--t-corpo)] leading-[1.19] ${LINK}`}>
             {t('rodPlanear')}
@@ -188,7 +188,7 @@ export default function HomeRodape() {
         {/* Fotografia e "Planear visita" por baixo (fora da imagem) */}
         <div className="flex flex-col gap-[calc(18*var(--u))] px-[calc(20*var(--u))] pt-[calc(36*var(--u))]">
           <div className="relative h-[calc(190*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-            <Image src="/home/menu-foto.jpg" alt="" fill sizes="100vw" className="object-cover object-[40%_50%]" />
+            <Image src="/home/menu-foto.jpg" alt="" fill sizes="(max-width: 1023px) 94vw, 1px" className="object-cover object-[40%_50%]" />
           </div>
           <Link href={BILHETEIRA} {...externo(BILHETEIRA)} className={`alvo-toque group/btn sem-luz self-start flex items-center gap-[calc(9.6*var(--u))] text-[16px] leading-[1.25] ${LINK}`}>
             {t('rodPlanear')}

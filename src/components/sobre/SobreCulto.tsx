@@ -47,7 +47,7 @@ export default function SobreCulto() {
             <Revelar key={e.chave} atraso={100 + i * 120} className="max-lg:w-full md:max-lg:w-auto md:max-lg:min-w-0 md:max-lg:flex-1">
               <div className="flex flex-col gap-[calc(20*var(--u))] max-lg:w-full!" style={{ width: u(e.largura) }}>
                 <div className="relative h-[calc(420*var(--u))] max-lg:h-[calc(300*var(--u))] md:max-lg:h-[calc(240*var(--u))] w-full rounded-[calc(4*var(--u))] overflow-hidden">
-                  <Image src={FOTO} alt="" fill sizes="445px" className="object-cover" />
+                  <Image src={FOTO} alt="" fill sizes="(max-width: 767px) 90vw, (max-width: 1023px) 22vw, 23vw" className="object-cover" />
                 </div>
                 <div className="flex flex-col gap-[calc(20*var(--u))] w-full">
                   <h3 className="font-display text-[length:calc(40*var(--u))] leading-[calc(35.2*var(--u))] tracking-[calc(-0.192*var(--u))] font-normal md:max-lg:text-[length:calc(22*var(--u))] md:max-lg:leading-[calc(26*var(--u))] text-[var(--bege-escuro-2)]">

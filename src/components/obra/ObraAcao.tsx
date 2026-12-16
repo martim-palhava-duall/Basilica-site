@@ -83,7 +83,7 @@ export default function ObraAcao() {
             <li key={c.chave} className="shrink-0 self-start max-lg:w-full!" style={{ width: u(c.largura) }}>
               <article className="flex flex-col gap-[calc(20*var(--u))]">
                 <div className="relative h-[calc(541*var(--u))] max-lg:h-[calc(300*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-                  <Image src={c.foto} alt={t(`${c.chave}Alt`)} fill sizes="445px" className="object-cover" />
+                  <Image src={c.foto} alt={t(`${c.chave}Alt`)} fill sizes="(max-width: 767px) 90vw, (max-width: 1023px) 46vw, 31vw" className="object-cover" />
                 </div>
                 <div className="flex w-full flex-col gap-[calc(20*var(--u))]">
                   <h3 className="font-display text-[length:calc(40*var(--u))] max-lg:text-[length:calc(30*var(--u))] leading-[calc(35.2*var(--u))] max-lg:leading-[calc(34*var(--u))] tracking-[calc(-0.192*var(--u))] font-normal whitespace-nowrap max-lg:whitespace-normal">{t(`${c.chave}Titulo`)}</h3>

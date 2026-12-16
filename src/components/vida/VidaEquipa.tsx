@@ -44,7 +44,7 @@ export default function VidaEquipa() {
         <div className="flex items-center gap-[calc(64*var(--u))] max-lg:flex-col max-lg:items-stretch max-lg:gap-[calc(28*var(--u))] w-full">
           <Revelar>
             <div className="relative h-[calc(535*var(--u))] w-[calc(562*var(--u))] max-lg:h-[calc(380*var(--u))] max-lg:w-full shrink-0 rounded-[calc(4*var(--u))] overflow-hidden">
-              <Image src={FOTO} alt="Monsenhor Duarte da Cunha" fill sizes="562px" className="object-cover" />
+              <Image src={FOTO} alt="Monsenhor Duarte da Cunha" fill sizes="(max-width: 1023px) 94vw, 40vw" className="object-cover" />
             </div>
           </Revelar>
           <Revelar atraso={150}>
@@ -79,7 +79,7 @@ export default function VidaEquipa() {
                 <Revelar key={v.chave} atraso={(i % 3) * 120}>
                   <div className="flex flex-col gap-[calc(20*var(--u))] w-full">
                     <div className="relative h-[calc(321*var(--u))] max-lg:h-[calc(200*var(--u))] w-full rounded-[calc(4*var(--u))] overflow-hidden">
-                      <Image src={FOTO} alt={v.nome} fill sizes="445px" className="object-cover" />
+                      <Image src={FOTO} alt={v.nome} fill sizes="(max-width: 767px) 43vw, (max-width: 1023px) 30vw, 31vw" className="object-cover" />
                     </div>
                     <div className="flex flex-col gap-[calc(12*var(--u))] max-lg:gap-[calc(6*var(--u))] w-full">
                       <p className="text-[length:var(--t-corpo)] max-lg:text-[length:calc(13*var(--u))] leading-[1.19] max-lg:leading-[calc(16*var(--u))] max-lg:opacity-60">{t(v.chave)}</p>

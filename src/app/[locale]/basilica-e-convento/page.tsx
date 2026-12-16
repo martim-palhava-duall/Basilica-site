@@ -13,7 +13,7 @@ import BasilicaHistoria from '@/components/basilica/BasilicaHistoria'
 import SobreGaleria from '@/components/sobre/SobreGaleria'
 import PaginaInterior from '@/components/home/PaginaInterior'
 
-export const metadata: Metadata = { title: 'Basílica e Convento da Estrela' }
+export const metadata: Metadata = { title: 'Basílica e Convento da Estrela', alternates: { canonical: '/basilica-e-convento' } }
 
 /**
  * Basílica e Convento da Estrela (Visitar) — design novo (Figma, nó 111:1058).

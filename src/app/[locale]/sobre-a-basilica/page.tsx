@@ -12,7 +12,7 @@ import SobreHistoria from '@/components/sobre/SobreHistoria'
 import SobreVisitar from '@/components/sobre/SobreVisitar'
 import SobreParoquia from '@/components/sobre/SobreParoquia'
 
-export const metadata: Metadata = { title: 'Sobre nós' }
+export const metadata: Metadata = { title: 'Sobre nós', alternates: { canonical: '/sobre-a-basilica' } }
 
 /**
  * Sobre nós — design novo (Figma, nó 170:3074). Em construção, secção a secção.

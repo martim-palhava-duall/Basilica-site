@@ -10,7 +10,7 @@ import ObraAcao from '@/components/obra/ObraAcao'
 import ObraComoContribuir from '@/components/obra/ObraComoContribuir'
 import ObraConvite from '@/components/obra/ObraConvite'
 
-export const metadata: Metadata = { title: 'Obra Social' }
+export const metadata: Metadata = { title: 'Obra Social', alternates: { canonical: '/obra-social' } }
 
 /**
  * Obra Social — design novo (Figma, nó 199:369): abertura, introdução, ação

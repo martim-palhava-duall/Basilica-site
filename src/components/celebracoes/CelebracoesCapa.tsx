@@ -31,7 +31,7 @@ export default function CelebracoesCapa() {
         </div>
         <Revelar atraso={200} className="w-full">
           <div className="relative h-[calc(600*var(--u))] max-lg:h-[calc(320*var(--u))] w-full rounded-[calc(4*var(--u))] overflow-hidden">
-            <Image src="/home/oque-celebrar.jpg" alt={t('capaAlt')} fill priority sizes="1376px" className="object-cover object-[50%_91%]" />
+            <Image src="/home/oque-celebrar.jpg" alt={t('capaAlt')} fill priority sizes="(max-width: 1023px) 94vw, 96vw" className="object-cover object-[50%_91%]" />
           </div>
         </Revelar>
       </div>

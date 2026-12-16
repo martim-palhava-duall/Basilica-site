@@ -17,9 +17,9 @@ export default function DonativosSustentar() {
     <section id="sustentar" data-barra="var(--vermelho)" data-barra-tom="escuro" className="flex h-[calc(900*var(--u))] w-full items-start max-lg:h-auto max-lg:flex-col max-lg:items-stretch">
       {/* ── Fotografia ── */}
       <div className="relative h-[calc(900*var(--u))] w-[calc(710*var(--u))] max-lg:h-[calc(360*var(--u))] max-lg:w-full shrink-0 overflow-hidden">
-        <Image src="/home/oque-rezar-fundo.jpg" alt="" fill sizes="710px" className="object-cover" />
+        <Image src="/home/oque-rezar-fundo.jpg" alt="" fill sizes="(max-width: 1023px) 100vw, 50vw" className="object-cover" />
         <div className="absolute -bottom-[calc(15*var(--u))] -left-[calc(20*var(--u))] h-[calc(1118*var(--u))] w-[calc(745*var(--u))] max-lg:bottom-0 max-lg:left-0 max-lg:h-full max-lg:w-full overflow-hidden rounded-[calc(4*var(--u))] max-lg:rounded-none">
-          <Image src="/home/somos-interior.jpg" alt={t('susFotoAlt')} fill sizes="745px" className="object-cover" />
+          <Image src="/home/somos-interior.jpg" alt={t('susFotoAlt')} fill sizes="(max-width: 1023px) 100vw, 52vw" className="object-cover" />
         </div>
       </div>
 
@@ -48,10 +48,10 @@ export default function DonativosSustentar() {
             <div className="flex w-full items-center gap-[calc(16*var(--u))] px-[calc(32*var(--u))] max-lg:px-0">
               <div className="relative size-[calc(72*var(--u))] shrink-0 overflow-hidden rounded-[calc(4*var(--u))]">
                 <div className="absolute top-0 h-full overflow-hidden" style={{ left: '-38.95%', width: '177.9%' }}>
-                  <Image src="/home/missao-thumb-fundo.jpg" alt="" fill sizes="128px" className="object-cover" />
+                  <Image src="/home/missao-thumb-fundo.jpg" alt="" fill sizes="(max-width: 767px) 33vw, (max-width: 1023px) 20vw, 9vw" className="object-cover" />
                 </div>
                 <div className="absolute h-[calc(101*var(--u))] w-[calc(152*var(--u))]" style={{ left: '50%', top: 'calc(50% + 0.5px)', transform: 'translate(-50%, -50%)' }}>
-                  <Image src="/home/missao-thumb.jpg" alt="" fill sizes="152px" className="object-cover" />
+                  <Image src="/home/missao-thumb.jpg" alt="" fill sizes="(max-width: 767px) 39vw, (max-width: 1023px) 24vw, 11vw" className="object-cover" />
                 </div>
               </div>
               <p className="max-w-[calc(224*var(--u))] whitespace-nowrap pr-[calc(32.25*var(--u))] text-[length:var(--t-etiqueta)] leading-[1.6] opacity-85">

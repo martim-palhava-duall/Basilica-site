@@ -16,7 +16,7 @@ import CelebracoesContacto from '@/components/celebracoes/CelebracoesContacto'
 import CelebracoesSacramentos from '@/components/celebracoes/CelebracoesSacramentos'
 import PaginaInterior from '@/components/home/PaginaInterior'
 
-export const metadata: Metadata = { title: 'Celebrações' }
+export const metadata: Metadata = { title: 'Celebrações', alternates: { canonical: '/celebracoes' } }
 
 /**
  * Entronização e Bênção da Casa estão escondidas por pedido do cliente (as

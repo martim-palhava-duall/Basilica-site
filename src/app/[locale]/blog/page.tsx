@@ -7,7 +7,7 @@ import NoticiasGrelha from '@/components/noticias/NoticiasGrelha'
 import NoticiasDestaque from '@/components/noticias/NoticiasDestaque'
 import NoticiasAbertura from '@/components/noticias/NoticiasAbertura'
 
-export const metadata: Metadata = { title: 'Notícias' }
+export const metadata: Metadata = { title: 'Notícias', alternates: { canonical: '/blog' } }
 
 /**
  * Notícias — design novo (Figma, nó 111:2634). Em construção, secção a secção.

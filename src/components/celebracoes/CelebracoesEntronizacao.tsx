@@ -23,7 +23,7 @@ export default function CelebracoesEntronizacao() {
       className="flex h-[calc(561*var(--u))] w-full items-center gap-[calc(20*var(--u))] bg-[var(--azul-escuro)] text-[var(--bege-claro-2)]"
     >
       <div className="relative h-[calc(561*var(--u))] w-[calc(710*var(--u))] shrink-0">
-        <Image src="/celebracoes/sextas.jpg" alt={t('entAlt')} fill sizes="710px" className="object-cover object-[50%_30%]" />
+        <Image src="/celebracoes/sextas.jpg" alt={t('entAlt')} fill sizes="(max-width: 1023px) 100vw, 50vw" className="object-cover object-[50%_30%]" />
       </div>
 
       <div className="flex w-[calc(678*var(--u))] flex-col gap-[calc(80*var(--u))] px-[calc(32*var(--u))]">

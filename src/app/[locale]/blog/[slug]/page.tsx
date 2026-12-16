@@ -14,7 +14,10 @@ export function generateStaticParams() {
   return NOTICIAS.map(({ slug }) => ({ slug }))
 }
 
-export const metadata: Metadata = { title: 'Notícia' }
+export async function generateMetadata({ params }: { params: Promise<{ slug: string }> }): Promise<Metadata> {
+  const { slug } = await params
+  return { title: 'Notícia', alternates: { canonical: `/blog/${slug}` } }
+}
 
 /**
  * Detalhe de Notícia — design novo (Figma, nó 111:2920). Ainda não há notícias

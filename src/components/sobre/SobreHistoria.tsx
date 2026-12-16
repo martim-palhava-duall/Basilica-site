@@ -167,7 +167,7 @@ export default function SobreHistoria() {
               style={{ opacity: i === ativa ? 1 : 0.35 }}
             >
               <div className="relative h-[calc(300*var(--u))] md:h-[calc(340*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-                <Image src={d.foto} alt={i === ativa ? t('histFotoAlt') : ''} fill sizes="100vw" loading="eager" draggable={false} className="object-cover object-bottom" />
+                <Image src={d.foto} alt={i === ativa ? t('histFotoAlt') : ''} fill sizes="(max-width: 1023px) 94vw, 1px" loading={Math.abs(i - ativa) <= 1 ? 'eager' : 'lazy'} draggable={false} className="object-cover object-bottom" />
               </div>
               <div className="flex flex-col gap-[calc(14*var(--u))]">
                 <p className="font-display text-[length:calc(28*var(--u))] leading-[calc(32*var(--u))]" style={TRIM}>{t('histDecada', { ano: d.ano })}</p>
@@ -197,7 +197,7 @@ export default function SobreHistoria() {
       <div className="absolute left-[calc(963*var(--u))] top-[calc(342*var(--u))] h-[calc(541*var(--u))] w-[calc(445*var(--u))] max-lg:hidden rounded-[calc(4*var(--u))] overflow-hidden">
         {DECADAS.map((d, i) => (
           <div key={d.ano} className={`absolute inset-0 ${FADE}`} style={{ opacity: i === ativa ? 1 : 0 }}>
-            <Image src={d.foto} alt={i === ativa ? t('histFotoAlt') : ''} fill sizes="445px" className="object-cover object-bottom" />
+            <Image src={d.foto} alt={i === ativa ? t('histFotoAlt') : ''} fill sizes="(max-width: 1023px) 1px, 31vw" className="object-cover object-bottom" />
           </div>
         ))}
       </div>

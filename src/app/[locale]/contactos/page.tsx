@@ -8,7 +8,7 @@ import ContactosRedes from '@/components/contactos/ContactosRedes'
 import ContactosFe from '@/components/contactos/ContactosFe'
 import SobreConvento from '@/components/sobre/SobreConvento'
 
-export const metadata: Metadata = { title: 'Contactos' }
+export const metadata: Metadata = { title: 'Contactos', alternates: { canonical: '/contactos' } }
 
 /**
  * Contactos — design novo (Figma, nó 111:3490): formulário e dados, redes

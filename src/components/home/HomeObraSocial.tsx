@@ -143,7 +143,7 @@ export default function HomeObraSocial() {
               aria-hidden="true"
               className="obra-foto max-lg:hidden pointer-events-none absolute left-1/2 top-1/2 h-[calc(282*var(--u))] w-[calc(246*var(--u))] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-[calc(4*var(--u))] opacity-0 will-change-[opacity] group-hover/obra:opacity-100 group-focus-visible/obra:opacity-100"
             >
-              <Image src={o.foto} alt="" fill sizes="246px" className="object-cover" />
+              <Image src={o.foto} alt="" fill sizes="(max-width: 1023px) 1px, 18vw" className="object-cover" />
             </div>
           </a>
         ))}

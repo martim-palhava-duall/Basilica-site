@@ -48,10 +48,10 @@ export default function SobreVisitar() {
           <div className="flex items-center gap-[calc(32*var(--u))] max-lg:gap-[calc(12*var(--u))] md:max-lg:gap-[calc(18*var(--u))]">
             <Thumb>
               <div className="absolute left-0 w-full" style={{ top: '-50.32%', height: '200.64%' }}>
-                <Image src="/home/oque-rezar-fundo.jpg" alt="" fill sizes="112px" className="object-cover" />
+                <Image src="/home/oque-rezar-fundo.jpg" alt="" fill sizes="(max-width: 1023px) 15vw, 8vw" className="object-cover" />
               </div>
               <div className="absolute left-1/2 top-1/2 h-[calc(78*var(--u))] w-[calc(117*var(--u))] max-lg:h-[calc(39*var(--u))] max-lg:w-[calc(58.5*var(--u))] md:max-lg:h-[calc(58*var(--u))] md:max-lg:w-[calc(87*var(--u))] -translate-x-1/2 -translate-y-1/2 overflow-hidden rounded-[calc(4*var(--u))]">
-                <Image src="/sobre/visitar-cupula.jpg" alt="" fill sizes="117px" className="object-cover" />
+                <Image src="/sobre/visitar-cupula.jpg" alt="" fill sizes="(max-width: 1023px) 16vw, 9vw" className="object-cover" />
               </div>
             </Thumb>
             <p className={LINHA} style={TRIM}>
@@ -71,7 +71,7 @@ export default function SobreVisitar() {
               {' '}<span className="italic font-light" style={ITALICO}>{t('visitarL2b')}</span>
             </p>
             <Thumb>
-              <Image src="/home/dest-3.jpg" alt="" fill sizes="112px" className="object-cover" />
+              <Image src="/home/dest-3.jpg" alt="" fill sizes="(max-width: 1023px) 15vw, 8vw" className="object-cover" />
             </Thumb>
           </div>
         </Revelar>
@@ -82,7 +82,7 @@ export default function SobreVisitar() {
         <Revelar atraso={390}>
           <div className="flex items-center gap-[calc(32*var(--u))] max-lg:gap-[calc(12*var(--u))] md:max-lg:gap-[calc(18*var(--u))]">
             <Thumb>
-              <Image src="/home/oque-rezar.jpg" alt="" fill sizes="112px" className="object-cover" />
+              <Image src="/home/oque-rezar.jpg" alt="" fill sizes="(max-width: 1023px) 15vw, 8vw" className="object-cover" />
             </Thumb>
             <p className={LINHA} style={TRIM}>
               <span>{t('visitarL3a')} </span>

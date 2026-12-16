@@ -33,7 +33,7 @@ export default function SobreCapa() {
         </div>
         <Revelar atraso={200} className="w-full">
           <div className="relative h-[calc(600*var(--u))] max-lg:h-[calc(320*var(--u))] w-full rounded-[calc(4*var(--u))] overflow-hidden">
-            <Image src="/sobre/capa.jpg" alt={t('capaAlt')} fill priority sizes="1376px" className="object-cover object-[50%_65%]" />
+            <Image src="/sobre/capa.jpg" alt={t('capaAlt')} fill priority sizes="(max-width: 1023px) 94vw, 96vw" className="object-cover object-[50%_65%]" />
           </div>
         </Revelar>
       </div>

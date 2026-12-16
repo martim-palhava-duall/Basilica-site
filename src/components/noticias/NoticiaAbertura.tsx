@@ -29,7 +29,7 @@ export default function NoticiaAbertura({ etiqueta, titulo, foto, fotoPosicao }:
         </div>
         <Revelar atraso={250} className="w-full">
           <div className="relative h-[calc(600*var(--u))] max-lg:h-[calc(280*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-            <Image src={foto} alt="" fill priority sizes="1376px" className="object-cover" style={fotoPosicao ? { objectPosition: fotoPosicao } : undefined} />
+            <Image src={foto} alt="" fill priority sizes="(max-width: 1023px) 94vw, 96vw" className="object-cover" style={fotoPosicao ? { objectPosition: fotoPosicao } : undefined} />
           </div>
         </Revelar>
       </div>

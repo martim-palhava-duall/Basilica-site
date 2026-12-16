@@ -13,7 +13,7 @@ import VidaIntro from '@/components/vida/VidaIntro'
 import VidaMovimentos from '@/components/vida/VidaMovimentos'
 import VidaSalas from '@/components/vida/VidaSalas'
 
-export const metadata: Metadata = { title: 'Vida da Paróquia' }
+export const metadata: Metadata = { title: 'Vida da Paróquia', alternates: { canonical: '/vida-paroquia' } }
 
 /**
  * Vida da Paróquia — design novo (Figma, nó 111:1936): abertura, introdução,

@@ -75,10 +75,10 @@ export default function NoticiasFiltroGrelha({
             <div className="relative h-[calc(295.98*var(--u))] max-lg:h-[calc(160*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
               {c.recorte ? (
                 <div className="absolute" style={{ left: u(c.recorte.left), top: u(c.recorte.top), width: u(c.recorte.width), height: u(c.recorte.height) }}>
-                  <Image src={c.foto} alt="" fill sizes="522px" className="object-cover" />
+                  <Image src={c.foto} alt="" fill sizes="(max-width: 767px) 100vw, (max-width: 1023px) 82vw, 37vw" className="object-cover" />
                 </div>
               ) : (
-                <Image src={c.foto} alt="" fill sizes="445px" className="object-cover" />
+                <Image src={c.foto} alt="" fill sizes="(max-width: 767px) 43vw, (max-width: 1023px) 30vw, 31vw" className="object-cover" />
               )}
             </div>
             <p className="pt-[calc(8*var(--u))] max-lg:pt-0 text-[length:var(--t-etiqueta)] leading-[1.4] text-[rgba(29,35,40,0.6)]">

@@ -37,7 +37,7 @@ export default function NoticiaCorpo() {
 
         <Revelar>
           <div className="relative h-[calc(500*var(--u))] max-lg:h-[calc(260*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-            <Image src="/noticias/corpo-1.jpg" alt={t('foto1Alt')} fill sizes="678px" className="object-cover" />
+            <Image src="/noticias/corpo-1.jpg" alt={t('foto1Alt')} fill sizes="(max-width: 1023px) 94vw, 48vw" className="object-cover" />
           </div>
         </Revelar>
 
@@ -54,7 +54,7 @@ export default function NoticiaCorpo() {
 
         <Revelar>
           <div className="relative h-[calc(500*var(--u))] max-lg:h-[calc(260*var(--u))] w-full overflow-hidden rounded-[calc(4*var(--u))]">
-            <Image src="/noticias/corpo-2.jpg" alt={t('foto2Alt')} fill sizes="678px" className="object-cover" />
+            <Image src="/noticias/corpo-2.jpg" alt={t('foto2Alt')} fill sizes="(max-width: 1023px) 94vw, 48vw" className="object-cover" />
           </div>
         </Revelar>
 

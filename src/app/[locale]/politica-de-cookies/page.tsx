@@ -7,6 +7,7 @@ import { POLITICA_COOKIES } from '@/lib/legal/cookies'
 export const metadata: Metadata = {
   title: 'Política de Cookies',
   description: 'Que cookies usa o site da Basílica da Estrela, para que servem e como pode controlá-los.',
+  alternates: { canonical: '/politica-de-cookies' },
 }
 
 /** Política de Cookies — conteúdo em lib/legal/cookies, desenho em components/legal/PaginaLegal */

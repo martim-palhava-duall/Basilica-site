@@ -105,10 +105,10 @@ export default function HomeQuemSomos() {
         </div>
 
         <div className="flex items-center justify-between w-full max-lg:flex-col max-lg:gap-[calc(16*var(--u))]">
-          {foto(0, '/home/somos-celebracao.jpg', t('somosAlt1'), 'h-[calc(600*var(--u))] w-[calc(794*var(--u))] max-lg:h-[calc(280*var(--u))] max-lg:w-full', '(max-width: 1023px) 100vw, 794px')}
+          {foto(0, '/home/somos-celebracao.jpg', t('somosAlt1'), 'h-[calc(600*var(--u))] w-[calc(794*var(--u))] max-lg:h-[calc(280*var(--u))] max-lg:w-full', '(max-width: 1023px) 100vw, 56vw')}
 
           <div className="flex flex-col gap-[calc(64*var(--u))] items-start w-[calc(518*var(--u))] max-lg:w-full max-lg:gap-[calc(32*var(--u))]">
-            {foto(1, '/basilica/conhecer-interior.jpg', t('somosAlt2'), 'h-[calc(417*var(--u))] w-full max-lg:h-[calc(220*var(--u))]', '(max-width: 1023px) 100vw, 518px')}
+            {foto(1, '/basilica/conhecer-interior.jpg', t('somosAlt2'), 'h-[calc(417*var(--u))] w-full max-lg:h-[calc(220*var(--u))]', '(max-width: 1023px) 100vw, 36vw')}
             <div className="flex flex-col gap-[calc(24*var(--u))] items-start w-full" style={surge(420)}>
               <p className="text-[length:var(--t-corpo)] leading-[1.5]">{t('somosTexto')}</p>
               <Link

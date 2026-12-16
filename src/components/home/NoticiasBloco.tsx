@@ -269,10 +269,10 @@ export default function NoticiasBloco({
             <div className="absolute inset-0" style={est('imagem', k)}>
               {'recorte' in n ? (
                 <div className="absolute" style={{ left: u(n.recorte.left), top: u(n.recorte.top), width: u(n.recorte.width), height: u(n.recorte.height) }}>
-                  <Image src={n.foto} alt="" fill sizes="522px" className="object-cover" />
+                  <Image src={n.foto} alt="" fill sizes="(max-width: 767px) 100vw, (max-width: 1023px) 93vw, 42vw" className="object-cover" />
                 </div>
               ) : (
-                <Image src={n.foto} alt="" fill sizes="445px" className="object-cover" />
+                <Image src={n.foto} alt="" fill sizes="(max-width: 767px) 100vw, (max-width: 1023px) 34vw, 36vw" className="object-cover" />
               )}
             </div>
             {entrada === 2 && <div aria-hidden="true" className="absolute inset-0" style={{ background: fundo, ...est('cortina', k) }} />}

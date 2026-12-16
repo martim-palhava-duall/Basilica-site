@@ -6,8 +6,7 @@ import SmoothScroll from '@/components/layout/SmoothScroll'
 import TransicaoPagina from '@/components/layout/TransicaoPagina'
 import '../globals.css'
 
-// Base dos endereços absolutos (imagem de partilha): o domínio de produção na Vercel, ou o local
-const BASE = process.env.VERCEL_PROJECT_PRODUCTION_URL ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}` : 'http://localhost:3000'
+import { BASE } from '@/lib/site'
 
 /**
  * Identidade (Figma, nó 226:870): favicon (src/app/favicon.ico + PNG 32/192/512 em
@@ -50,6 +49,10 @@ const MENSAGENS_CLIENTE = ['basilica', 'common', 'contactos', 'donativos', 'hora
 export function generateStaticParams() {
   return routing.locales.map((locale) => ({ locale }))
 }
+
+// Só as línguas de `routing` existem: qualquer outro valor (ex. /robots.txt ou
+// /ficheiro.xml, que o middleware não reescreve) dá 404 em vez de gerar a homepage no servidor.
+export const dynamicParams = false
 
 export default async function LocaleLayout({
   children,
