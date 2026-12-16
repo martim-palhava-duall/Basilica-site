@@ -53,7 +53,7 @@ export default function SobreGaleria({ fundo = 'var(--bege-claro-2)' }: { fundo?
   return (
     <section id="imagens"
       data-barra={fundo}
-      className="flex [--gal-l:calc(794*var(--u))] [--gal-p:calc(834*var(--u))] max-lg:[--gal-l:calc(300*var(--u))] max-lg:[--gal-p:calc(312*var(--u))] min-h-[calc(100svh_-_112*var(--u))] max-lg:min-h-0 max-lg:py-[calc(72*var(--u))] max-lg:gap-[calc(28*var(--u))] scroll-mt-[calc(112*var(--u))] flex-col items-center justify-center gap-[calc(40*var(--u))] w-full py-[calc(40*var(--u))] text-[var(--azul-escuro)]"
+      className="flex [--gal-l:calc(794*var(--u))] [--gal-p:calc(834*var(--u))] max-lg:[--gal-l:calc(300*var(--u))] max-lg:[--gal-p:calc(312*var(--u))] min-h-[calc(100svh_-_112*var(--u))] max-lg:min-h-0 max-lg:py-[calc(72*var(--u))] max-lg:gap-[calc(28*var(--u))] scroll-mt-[calc(112*var(--u))] flex-col items-center justify-center gap-[calc(64*var(--u))] w-full py-[calc(120*var(--u))] text-[var(--azul-escuro)]"
       style={{
         backgroundColor: fundo,
         ['--gal-h' as string]: 'clamp(calc(480 * var(--u)), calc(100svh - 330 * var(--u)), calc(624 * var(--u)))',
