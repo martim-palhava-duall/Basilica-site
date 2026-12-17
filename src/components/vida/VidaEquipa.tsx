@@ -5,13 +5,15 @@ import Revelar from '@/components/home/Revelar'
 /** Fotografia provisória: o desenho usa a mesma em todos até haver os retratos. */
 const FOTO = '/sobre/equipa-paroco.jpg'
 
-const VIGARIOS = [
-  { chave: 'eq1Papel', nome: 'Pe. Miguel Teixeira Duarte', bio: 'eq1Bio' },
+type Vigario = { chave: string; nome: string; bio?: string; foto?: string; posicao?: string }
+
+const VIGARIOS: readonly Vigario[] = [
+  { chave: 'eq1Papel', nome: 'Pe. Miguel Teixeira Duarte', bio: 'eq1Bio', foto: '/vida/equipa/miguel-teixeira-duarte.jpg', posicao: '50% 30%' },
   { chave: 'eq2Papel', nome: 'Pe. Paulino Mulamba', bio: 'eq2Bio' },
   { chave: 'eq3Papel', nome: 'Pe. Miguel Vasconcelos' },
   { chave: 'eq4Papel', nome: 'Pe. Ramiro da Cruz Ferreira' },
   { chave: 'eq5Papel', nome: 'Pe. Bernardo Magalhães' },
-] as const
+]
 
 /**
  * Vida da Paróquia, Equipa Pastoral — design novo (Figma, nó 224:67), desktop 1440.
@@ -79,13 +81,13 @@ export default function VidaEquipa() {
                 <Revelar key={v.chave} atraso={(i % 3) * 120}>
                   <div className="flex flex-col gap-[calc(20*var(--u))] w-full">
                     <div className="relative h-[calc(321*var(--u))] max-lg:h-[calc(200*var(--u))] w-full rounded-[calc(4*var(--u))] overflow-hidden">
-                      <Image src={FOTO} alt={v.nome} fill sizes="(max-width: 767px) 43vw, (max-width: 1023px) 30vw, 31vw" className="object-cover" />
+                      <Image src={v.foto ?? FOTO} alt={v.nome} fill sizes="(max-width: 767px) 43vw, (max-width: 1023px) 30vw, 31vw" className="object-cover" style={v.posicao ? { objectPosition: v.posicao } : undefined} />
                     </div>
                     <div className="flex flex-col gap-[calc(12*var(--u))] max-lg:gap-[calc(6*var(--u))] w-full">
                       <p className="text-[length:var(--t-corpo)] max-lg:text-[length:calc(13*var(--u))] leading-[1.19] max-lg:leading-[calc(16*var(--u))] max-lg:opacity-60">{t(v.chave)}</p>
                       <h4 className="font-display text-[length:calc(40*var(--u))] max-lg:text-[length:calc(22*var(--u))] leading-[calc(35.2*var(--u))] max-lg:leading-[calc(26*var(--u))] tracking-[calc(-0.192*var(--u))] font-normal whitespace-nowrap max-lg:whitespace-normal">{v.nome}</h4>
                     </div>
-                    {'bio' in v && (
+                    {v.bio && (
                       <div className="flex flex-col gap-[calc(12*var(--u))] w-full text-[length:var(--t-corpo)] max-lg:text-[length:calc(13*var(--u))] leading-[1.5] text-[rgba(29,35,40,0.6)]">
                         {t(v.bio).split('\n').map((p) => <p key={p}>{p}</p>)}
                       </div>
