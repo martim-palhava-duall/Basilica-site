@@ -8,7 +8,7 @@ const FOTO = '/sobre/equipa-paroco.jpg'
 type Vigario = { chave: string; nome: string; bio?: string; foto?: string; posicao?: string }
 
 const VIGARIOS: readonly Vigario[] = [
-  { chave: 'eq1Papel', nome: 'Pe. Miguel Teixeira Duarte', bio: 'eq1Bio', foto: '/vida/equipa/miguel-teixeira-duarte.jpg', posicao: '50% 30%' },
+  { chave: 'eq1Papel', nome: 'Pe. Miguel Teixeira Duarte', bio: 'eq1Bio', foto: '/vida/equipa/pe-miguel-teixeira-duarte.jpg' },
   { chave: 'eq2Papel', nome: 'Pe. Paulino Mulamba', bio: 'eq2Bio' },
   { chave: 'eq3Papel', nome: 'Pe. Miguel Vasconcelos' },
   { chave: 'eq4Papel', nome: 'Pe. Ramiro da Cruz Ferreira' },
