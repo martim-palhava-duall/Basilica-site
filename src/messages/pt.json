@@ -737,10 +737,10 @@
     "eqTitulo": "Equipa Pastoral",
     "eqSub": "Sacerdotes e colaboradores ao serviço da paróquia de Nossa Senhora da Lapa.",
     "eqParocoPapel": "Pároco desde outubro de 2024",
-    "eqBio1": "Ordenado sacerdote em 1993, esteve depois quatro anos em Roma, onde se doutorou em Teologia com uma tese sobre a Amizade segundo São Tomás de Aquino, publicada pela Principia em 2000. Foi secretário geral do Patriarcado (1997–2000) e pároco de São Vicente de Fora, em Lisboa.",
-    "eqBio2": "Em 2000 foi nomeado pároco do Alto Lumiar, Nossa Senhora do Carmo. Entre 1997 e 2007 foi assistente da Pastoral da Família do Patriarcado, e cofundou em 2001 o Instituto de Ciências da Família da Universidade Católica Portuguesa, que dirigiu até 2006.",
-    "eqBio3": "Em 2008 foi nomeado secretário geral do Conselho das Conferências Episcopais da Europa, por dois mandatos de cinco anos. Voltou a Portugal em 2018 como pároco de Santa Joana Princesa, retomando a pastoral da família do Patriarcado entre 2019 e 2024.",
-    "eqBio4": "Desde outubro de 2024 é pároco da Paróquia de Nossa Senhora da Lapa, à Estrela, em Lisboa. É membro do Cabido da Catedral.",
+    "eqBio1": "Ordenado sacerdote em 1993, doutorou-se em Teologia em Roma, com uma tese sobre a Amizade segundo São Tomás de Aquino.",
+    "eqBio2": "Foi secretário geral do Patriarcado (1997–2000) e pároco de São Vicente de Fora e do Alto Lumiar. Em 2001 cofundou o Instituto de Ciências da Família da Universidade Católica, que dirigiu até 2006.",
+    "eqBio3": "A partir de 2008 foi secretário geral do Conselho das Conferências Episcopais da Europa, durante dois mandatos. Voltou a Portugal em 2018, como pároco de Santa Joana Princesa, e retomou a pastoral da família do Patriarcado (2019–2024).",
+    "eqBio4": "É membro do Cabido da Catedral.",
     "eqVigarios": "Vigários e colaboradores",
     "eq1Papel": "Vigário paroquial · Desde 2025",
     "eq2Papel": "Vigário paroquial · Desde 2025",
@@ -776,8 +776,10 @@
     "galAlt7": "Altar da Basílica da Estrela visto de cima",
     "culto4Titulo": "Antigo Convento Carmelita",
     "culto4Texto": "Catequese, “o Doze” e o centro “co-laborandi”, no antigo carmelo.",
-    "eq1Bio": "Ordenado sacerdote em 2023, foi vigário paroquial das paróquias de Santos-o-Velho e São Francisco de Paula e capelão do Hospital CUF Tejo (2023–2025). Desde 2023 é capelão da Universidade Lusíada de Lisboa, onde leciona Ética e Deontologia Profissional, e colabora com o Colégio de São Tomás.\nEm 2025 foi nomeado vigário paroquial da Paróquia de Nossa Senhora da Lapa e assistente diocesano do Movimento da Mensagem de Fátima. Prossegue os estudos em Direito Canónico na Universidade Católica Portuguesa.",
-    "eq2Bio": "Ordenado sacerdote para a diocese de Cabinda, em Angola, a 23 de setembro de 1990. Foi prefeito de estudos no Seminário Propedêutico de Cabinda (1990–1992), pároco de Malembo (1994–2001) e de Belize (2001–2002), diretor espiritual do Seminário Maior de Filosofia (1995–1999) e professor de Psicologia no Seminário Maior de Cabinda (1998–2000).\nEm 2002 veio para Portugal, onde foi colaborador na Paróquia de Cascais até 2019. Doutorou-se em Teologia na Universidade Católica, em Lisboa (2016), e em Ciências da Educação na Católica do Porto (2020).\nColaborou depois nas Paróquias de Santo Amaro de Oeiras e São Julião da Barra (2020–2023) e, a partir de 2023, na Basílica da Estrela. Em 2025 foi nomeado vigário paroquial da Basílica da Estrela e da Paróquia dos Santos. É também capelão do Hospital CUF Tejo."
+    "eq1Bio": "Ordenado sacerdote em 2023, foi vigário paroquial de Santos-o-Velho e São Francisco de Paula. É capelão da Universidade Lusíada de Lisboa, onde leciona Ética e Deontologia Profissional, e assistente diocesano do Movimento da Mensagem de Fátima. Estuda Direito Canónico na Universidade Católica.",
+    "eq2Bio": "Ordenado sacerdote em 1990 para a diocese de Cabinda, em Angola, onde foi pároco e professor no seminário. Veio para Portugal em 2002 e serviu em Cascais e Oeiras. É doutorado em Teologia e em Ciências da Educação pela Universidade Católica. Está na Basílica da Estrela desde 2023 e é também vigário da Paróquia dos Santos e capelão do Hospital CUF Tejo.",
+    "eq6Papel": "Diácono permanente",
+    "eq6Bio": "Natural do concelho da Lourinhã, começou aos 17 anos no cartório da Paróquia da Amadora e passou depois pelos da Falagueira, da Graça e de São Vicente de Fora. Fez a formação no Seminário dos Olivais e foi ordenado diácono permanente em 2021 por D. Manuel Clemente. Colabora com o pároco nos sacramentos, na proclamação da Palavra e no acompanhamento dos fiéis, e serve também o movimento LOC/MCTC."
   },
   "basilica": {
     "label": "Visitar",

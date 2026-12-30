@@ -10,6 +10,7 @@ type Vigario = { chave: string; nome: string; bio?: string; foto?: string; posic
 const VIGARIOS: readonly Vigario[] = [
   { chave: 'eq1Papel', nome: 'Pe. Miguel Teixeira Duarte', bio: 'eq1Bio', foto: '/vida/equipa/pe-miguel-teixeira-duarte.jpg' },
   { chave: 'eq2Papel', nome: 'Pe. Paulino Mulamba', bio: 'eq2Bio' },
+  { chave: 'eq6Papel', nome: 'Diácono Nuno Andrade', bio: 'eq6Bio', foto: '/vida/equipa/diacono-nuno-andrade.jpg' },
   { chave: 'eq3Papel', nome: 'Pe. Miguel Vasconcelos' },
   { chave: 'eq4Papel', nome: 'Pe. Ramiro da Cruz Ferreira' },
   { chave: 'eq5Papel', nome: 'Pe. Bernardo Magalhães' },
